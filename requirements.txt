@@ -1,0 +1,16 @@
+openai
+easyocr
+faiss-cpu
+numpy
+paddleocr
+paddlepaddle
+fastapi
+uvicorn
+faiss-cpu
+langchain-openai
+langchain-community
+python-dotenv
+opencv-python
+ pytesseract
+ pillow
+ opencv-python
